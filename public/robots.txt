@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /api/
+Sitemap: https://smart-watch-copy.vercel.app/sitemap.xml

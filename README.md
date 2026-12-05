@@ -1,5 +1,7 @@
 # Wristnote
 
+[Open Wristnote](https://smart-watch-copy.vercel.app/)
+
 Wristnote moves plain text and links from one device to another. Paste your text, create a note, then open its short link or enter its code on the receiving device. Tap **Copy text** to copy the whole note. For a note containing one web address, **Open link** takes you directly to that address.
 
 On Apple Watch, open the note link from Messages or Mail. Browser and OS clipboard support determine whether one-tap copy works. If it is blocked, Wristnote tries the browser's legacy clipboard command and then selects the text where possible for manual copy. The note stays readable when scripts are disabled.
